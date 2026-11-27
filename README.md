@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Naeem Ahmed Khan 👋
 
-<!--
-**naeemahmed972/naeemahmed972** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Developer & Data Analyst** from Pakistan — I build tools that **collect, clean and visualise data**.
 
-Here are some ideas to get you started:
+- 🎓 BS Computer Science (Virtual University of Pakistan)
+- 🛠️ Currently: web scraping, data automation, analysis & dashboards
+- 📈 Learning: machine learning & data science
+- 💼 Available for freelance work → [Upwork](https://www.upwork.com/freelancers/~0147b4da7f0f5c4eec?mp_source=share)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tech stack
+**Languages:** Python · C++ · SQL
+**Data:** Pandas · NumPy · openpyxl · Matplotlib · Plotly
+**Scraping & automation:** Requests · BeautifulSoup · Selenium/Playwright · Scrapy · asyncio
+**Tools:** Git · Jupyter · VS Code · Excel · Power BI
+
+## 🚀 Featured projects
+| Project | What it does | Stack |
+|---|---|---|
+| [API Report Automation](https://github.com/<username>/<repo>) | Pulls live data from a public API and generates a formatted Excel report | Python, requests, openpyxl |
+| *(next project)* | | |
+
+## 📫 Contact
+[LinkedIn](www.linkedin.com/in/naeem-ahmed-khan-a41063177) · [Upwork](https://www.upwork.com/freelancers/~0147b4da7f0f5c4eec?mp_source=share)
+
